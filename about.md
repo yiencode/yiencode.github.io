@@ -7,7 +7,7 @@ permalink: /about/
   <h1 class="post-title">关于我</h1>
   <div class="post-content">
     <p>你好，欢迎来到我的博客！</p>
-    <p>我是 <strong>Yiencode</strong>，热爱编程与创造。这里记录我的学习笔记、项目经验和技术思考。</p>
+    <p>我是 <strong>洲李子</strong>，热爱编程与创造。这里记录我的学习笔记、项目经验和技术思考。</p>
     <h2>你可以在这里找到</h2>
     <ul>
       <li>编程学习笔记与教程</li>
