@@ -12,6 +12,7 @@ nav:
     url: /about/
 
 # 构建（GitHub Pages 官方支持）
+permalink: pretty
 markdown: kramdown
 kramdown:
   syntax_highlighter: rouge
