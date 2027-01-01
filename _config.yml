@@ -1,0 +1,22 @@
+title: Yiencode
+description: 记录代码、学习与生活的个人博客
+lang: zh-CN
+url: "https://yiencode.github.io"
+author: Yiencode
+
+# 导航
+nav:
+  - title: 首页
+    url: /
+  - title: 关于
+    url: /about/
+
+# 构建（GitHub Pages 官方支持）
+markdown: kramdown
+kramdown:
+  syntax_highlighter: rouge
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

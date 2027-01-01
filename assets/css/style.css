@@ -1,0 +1,125 @@
+/* ===== Yiencode Blog · Modern Theme ===== */
+:root {
+  --bg: #f7f8fa;
+  --bg-card: #ffffff;
+  --text: #1a1d23;
+  --text-muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #4f6ef7;
+  --accent-2: #9333ea;
+  --code-bg: #f3f4f6;
+  --shadow: 0 1px 3px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.05);
+}
+html[data-theme="dark"] {
+  --bg: #0d1017;
+  --bg-card: #161b24;
+  --text: #e6e9ef;
+  --text-muted: #8b93a3;
+  --border: #2a3140;
+  --accent: #7c93ff;
+  --accent-2: #c084fc;
+  --code-bg: #1c2230;
+  --shadow: 0 1px 3px rgba(0,0,0,.4), 0 4px 20px rgba(0,0,0,.3);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  transition: background .3s, color .3s;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.container { max-width: 860px; margin: 0 auto; padding: 0 20px; width: 100%; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: saturate(180%) blur(12px);
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+.nav { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.brand {
+  font-weight: 800; font-size: 1.2rem; letter-spacing: -.02em;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.nav-links { display: flex; align-items: center; gap: 22px; }
+.nav-links a { color: var(--text-muted); font-size: .95rem; }
+.nav-links a:hover { color: var(--text); text-decoration: none; }
+.theme-toggle {
+  background: none; border: 1px solid var(--border); border-radius: 8px;
+  padding: 4px 8px; cursor: pointer; font-size: 1rem; line-height: 1;
+}
+
+/* Hero */
+.hero { padding: 72px 0 40px; }
+.hero h1 { font-size: 2.2rem; letter-spacing: -.03em; line-height: 1.3; }
+.grad {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero p { color: var(--text-muted); margin-top: 12px; font-size: 1.05rem; }
+
+/* Posts */
+.section-title { font-size: 1.1rem; margin: 24px 0 16px; color: var(--text-muted); font-weight: 600; }
+.post-list { display: grid; gap: 16px; padding-bottom: 64px; }
+.post-card {
+  display: block; background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 22px 24px; box-shadow: var(--shadow);
+  transition: transform .2s, border-color .2s;
+}
+.post-card:hover { transform: translateY(-3px); border-color: var(--accent); text-decoration: none; }
+.post-card h3 { color: var(--text); font-size: 1.15rem; margin-bottom: 4px; }
+.post-meta { color: var(--text-muted); font-size: .85rem; }
+.post-excerpt { color: var(--text-muted); font-size: .95rem; margin-top: 8px; }
+.empty { color: var(--text-muted); padding-bottom: 64px; }
+
+/* Article */
+.post { padding: 48px 0 64px; }
+.post-title { font-size: 2rem; letter-spacing: -.02em; line-height: 1.35; }
+.post-date { color: var(--text-muted); font-size: .9rem; display: block; margin: 10px 0 32px; }
+.post-content { font-size: 1.02rem; }
+.post-content h2 { margin: 36px 0 14px; font-size: 1.4rem; letter-spacing: -.01em; }
+.post-content h3 { margin: 28px 0 12px; font-size: 1.15rem; }
+.post-content p { margin: 14px 0; }
+.post-content ul, .post-content ol { margin: 14px 0 14px 24px; }
+.post-content li { margin: 6px 0; }
+.post-content img { max-width: 100%; border-radius: 10px; }
+.post-content blockquote {
+  border-left: 3px solid var(--accent); padding: 4px 16px; margin: 16px 0;
+  color: var(--text-muted); background: var(--code-bg); border-radius: 0 8px 8px 0;
+}
+.post-content code {
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  background: var(--code-bg); padding: 2px 6px; border-radius: 6px; font-size: .88em;
+}
+.post-content pre {
+  background: var(--code-bg); border: 1px solid var(--border);
+  border-radius: 12px; padding: 18px; overflow-x: auto; margin: 18px 0;
+}
+.post-content pre code { background: none; padding: 0; font-size: .88rem; line-height: 1.6; }
+.post-content table { border-collapse: collapse; width: 100%; margin: 18px 0; }
+.post-content th, .post-content td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
+.post-content th { background: var(--code-bg); }
+.back-link { display: inline-block; margin-top: 40px; color: var(--text-muted); font-size: .95rem; }
+
+/* Footer */
+.site-footer {
+  margin-top: auto; border-top: 1px solid var(--border);
+  padding: 24px 0; color: var(--text-muted); font-size: .88rem;
+}
+
+@media (max-width: 640px) {
+  .hero { padding: 48px 0 28px; }
+  .hero h1 { font-size: 1.7rem; }
+  .post-title { font-size: 1.5rem; }
+  .nav-links { gap: 14px; }
+}
